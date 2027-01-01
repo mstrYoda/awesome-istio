@@ -60,6 +60,7 @@ A curated list of Istio Service Mesh related tools, frameworks and articles.
 - [Learn Istio: How to Manage, Monitor, and Secure your microservices](https://www.freecodecamp.org/news/learn-istio-manage-microservices/)
 - [Istio metrics merging](https://superorbital.io/journal/istio-metrics-merging/)
 - [Istio ServiceEntry: Every Field Explained (+ Prod YAML)](https://alexandre-vazquez.com/istio-serviceentry-explained/)
+- [Istio AuthorizationPolicy Bypass: HTTP/2 Method-Case Bug](https://devtoolhub.com/istio-authorizationpolicy-http2-bypass/)
 
 ### Books
 
